@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://vortexdrift313player"]
+
+[ext_resource type="Script" path="res://scripts/Player.gd" id="1_player"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(132, 194)
+
+[node name="Player" type="Area2D"]
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("1_player")
+
+[node name="Trail" type="Line2D" parent="."]
+width = 46.0
+texture_mode = 1
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Glow" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -142, 102, -58, 84, 92, 0, 144, -84, 92, -102, -58)
+
+[node name="Body" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -102, 62, -42, 54, 78, 0, 112, -54, 78, -62, -42)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_player")
+

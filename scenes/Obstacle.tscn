@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://vortexdrift313obstacle"]
+
+[ext_resource type="Script" path="res://scripts/Obstacle.gd" id="1_obstacle"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_obstacle"]
+size = Vector2(132, 188)
+
+[node name="Obstacle" type="Area2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_obstacle")
+
+[node name="Aura" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -132, 96, -88, 112, 88, 0, 134, -112, 88, -96, -88)
+
+[node name="Body" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -94, 58, -52, 64, 68, 0, 100, -64, 68, -58, -52)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_obstacle")
+

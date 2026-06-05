@@ -1,0 +1,14 @@
+.godot/
+.import/
+export/
+exports/
+build/
+dist/
+.tmp/
+.DS_Store
+*.apk
+*.aab
+*.pck
+*.zip
+*.log
+*.tmp
